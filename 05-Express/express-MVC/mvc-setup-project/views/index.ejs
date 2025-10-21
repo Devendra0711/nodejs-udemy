@@ -1,0 +1,21 @@
+ <!--!! View (Presentation Layer) -->
+ <!-- The view renders the data for the user. -->
+
+ <!DOCTYPE html>
+ <html>
+ <head>
+   <title>Users</title>
+ </head>
+ <body>
+   <h1>User List</h1>
+   <ul>
+     <% users.forEach(user => { %>
+       <li><%= user.name %></li>
+     <% }) %>
+   </ul>
+   <form action="/users" method="POST">
+     <input type="text" name="name" placeholder="Enter name" required>
+     <button type="submit">Add User</button>
+   </form>
+ </body>
+ </html>
