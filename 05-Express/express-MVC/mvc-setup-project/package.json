@@ -1,0 +1,18 @@
+{
+  "name": "mvc-setup-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": " node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.9.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
